@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>優雅沙龍 | Elegant Salon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">✂ 優雅沙龍</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">關於我們</a></li>
+          <li><a href="#services">服務項目</a></li>
+          <li><a href="#gallery">作品集</a></li>
+          <li><a href="#contact">聯絡我們</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>讓美麗從這裡開始</h1>
+      <p>專業造型・頂級護理・讓您煥然一新</p>
+      <a href="#contact" class="btn">立即預約</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">關於我們</h2>
+      <p class="section-sub">優雅沙龍成立於 2010 年，擁有超過十年的美髮與美容經驗。我們的專業團隊致力於為每一位顧客提供個人化的造型建議。</p>
+    </div>
+  </section>
+
+  <section id="services" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">服務項目</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">💇</div>
+          <h3>剪髮造型</h3>
+          <p>依據您的臉型與個性，量身打造專屬髮型。</p>
+          <span class="price">NT$ 600 起</span>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3>染髮上色</h3>
+          <p>使用頂級染劑，呈現自然光澤與持久色彩。</p>
+          <span class="price">NT$ 1,800 起</span>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌀</div>
+          <h3>燙髮塑型</h3>
+          <p>各式燙髮技術，讓髮型更有層次與立體感。</p>
+          <span class="price">NT$ 2,200 起</span>
+        </div>
+        <div class="card">
+          <div class="card-icon">✨</div>
+          <h3>深層護髮</h3>
+          <p>修護受損髮質，恢復秀髮柔順光亮。</p>
+          <span class="price">NT$ 800 起</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">作品集</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" style="background-color:#f3c2c2;">造型 1</div>
+        <div class="gallery-item" style="background-color:#c2daf3;">造型 2</div>
+        <div class="gallery-item" style="background-color:#c2f3d4;">造型 3</div>
+        <div class="gallery-item" style="background-color:#f3eac2;">造型 4</div>
+        <div class="gallery-item" style="background-color:#e2c2f3;">造型 5</div>
+        <div class="gallery-item" style="background-color:#f3c2e8;">造型 6</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">聯絡我們</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p>📍 台北市信義區信義路五段 7 號</p>
+          <p>📞 (02) 1234-5678</p>
+          <p>📧 hello@elegant-salon.tw</p>
+          <p>🕐 週一至週六 10:00 – 20:00</p>
+        </div>
+        <form class="contact-form">
+          <input type="text" placeholder="您的姓名" required />
+          <input type="tel" placeholder="聯絡電話" required />
+          <select>
+            <option value="">選擇服務項目</option>
+            <option>剪髮造型</option>
+            <option>染髮上色</option>
+            <option>燙髮塑型</option>
+            <option>深層護髮</option>
+          </select>
+          <textarea placeholder="其他備注..." rows="4"></textarea>
+          <button type="submit" class="btn">送出預約</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 優雅沙龍 Elegant Salon. 版權所有。</p>
+  </footer>
+
+</body>
+</html>

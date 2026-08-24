@@ -1,294 +1,440 @@
 === STDOUT ===
-[38;5;141m> [0m先看一下目前目錄的狀況。[0m[0m
+[38;5;141m> [0m先看看現有的專案結構。[0m[0m
 Reading directory: [38;5;141mC:\Users\roy10\Desktop\salon-website[0m[38;5;244m (using tool: read, max depth: 2, max entries: 1000, excluding: defaults)[0m
-[38;5;10m ✓ [0mSuccessfully read directory [38;5;141mC:\Users\roy10\Desktop\salon-website[0m [38;5;244m(1 entries)[0m
-[38;5;244m - Completed in 0.0s[0m
+[38;5;10m ✓ [0mSuccessfully read directory [38;5;141mC:\Users\roy10\Desktop\salon-website[0m [38;5;244m(4 entries)[0m
+[38;5;244m - Completed in 0.3s[0m
 
-Reading file: [38;5;141mC:\Users\roy10\Desktop\salon-website\index.html[0m, all lines[38;5;244m (using tool: read)[0m
-[38;5;10m ✓ [0mSuccessfully read [38;5;244m60 bytes[0m from C:\Users\roy10\Desktop\salon-website\index.html
-[38;5;244m - Completed in 0.0s[0m
+Batch fs_read operation with [38;5;141m2[0m operations[38;5;244m (using tool: read)[0m
 
-[38;5;141m> [0m建立完整的 [38;5;10mindex.html[0m 和 [38;5;10mstyle.css[0m。[0m[0m
+↱ Operation 1: Reading file: [38;5;141mC:\Users\roy10\Desktop\salon-website\index.html[0m, all lines
+↱ Operation 2: Reading file: [38;5;141mC:\Users\roy10\Desktop\salon-website\style.css[0m, all lines
+[38;5;10m ✓ [0mSuccessfully read [38;5;244m4240 bytes[0m from C:\Users\roy10\Desktop\salon-website\index.html
+
+[38;5;10m ✓ [0mSuccessfully read [38;5;244m3300 bytes[0m from C:\Users\roy10\Desktop\salon-website\style.css
+
+ ⋮ 
+
+[38;5;244m- [0mSummary: 2 operations processed, 2 successful, 0 failed
+[38;5;244m - Completed in 0.1s[0m
+
+[38;5;141m> [0m現有網站已讀取完畢，現在生成一個全新風格的沙龍靜態網站（以「現代極簡黑金風」重新設計）。[0m[0m
 I'll create the following file: [38;5;141mindex.html[0m[38;5;244m (using tool: write)[0m
-Purpose: 完整的沙龍網站 HTML，包含導覽列、Hero 區塊、關於我們、服務項目、作品集、聯絡表單與頁尾。
+Purpose: 全新黑金極簡風格沙龍首頁
 
-[38;5;141m> [0m這是環境限制，[38;5;10mfs_write[0m 在非互動模式下被封鎖了。我可以直接把完整的檔案內容輸出給你，你再手動貼上或用其他方式建立。[0m[0m
+[49m[38;5;9m-   1     [0m:[38;5;9m[49m <!DOCTYPE html>
+[0m[49m[38;5;9m-   2     [0m:[38;5;9m[49m <html lang="zh-TW">
+[0m[49m[38;5;9m-   3     [0m:[38;5;9m[49m <head>
+[0m[49m[38;5;9m-   4     [0m:[38;5;9m[49m   <meta charset="UTF-8" />
+[0m[49m[38;5;9m-   5     [0m:[38;5;9m[49m   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+[0m[49m[38;5;9m-   6     [0m:[38;5;9m[49m   <title>優雅沙龍 | Elegant Salon</title>
+[0m[49m[38;5;9m-   7     [0m:[38;5;9m[49m   <link rel="stylesheet" href="style.css" />
+[0m[49m[38;5;9m-   8     [0m:[38;5;9m[49m </head>
+[0m[49m[38;5;9m-   9     [0m:[38;5;9m[49m <body>
+[0m[49m[38;5;9m-  10     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m-  11     [0m:[38;5;9m[49m   <header class="navbar">
+[0m[49m[38;5;9m-  12     [0m:[38;5;9m[49m     <div class="container nav-inner">
+[0m[49m[38;5;9m-  13     [0m:[38;5;9m[49m       <div class="logo">✂ 優雅沙龍</div>
+[0m[49m[38;5;9m-  14     [0m:[38;5;9m[49m       <nav>
+[0m[49m[38;5;9m-  15     [0m:[38;5;9m[49m         <ul class="nav-links">
+[0m[49m[38;5;9m-  16     [0m:[38;5;9m[49m           <li><a href="#about">關於我們</a></li>
+[0m[49m[38;5;9m-  17     [0m:[38;5;9m[49m           <li><a href="#services">服務項目</a></li>
+[0m[49m[38;5;9m-  18     [0m:[38;5;9m[49m           <li><a href="#gallery">作品集</a></li>
+[0m[49m[38;5;9m-  19     [0m:[38;5;9m[49m           <li><a href="#contact">聯絡我們</a></li>
+[0m[49m[38;5;9m-  20     [0m:[38;5;9m[49m         </ul>
+[0m[49m[38;5;9m-  21     [0m:[38;5;9m[49m       </nav>
+[0m[49m[38;5;9m-  22     [0m:[38;5;9m[49m     </div>
+[0m[49m[38;5;9m-  23     [0m:[38;5;9m[49m   </header>
+[0m[49m[38;5;9m-  24     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m-  25     [0m:[38;5;9m[49m   <section class="hero">
+[0m[49m[38;5;9m-  26     [0m:[38;5;9m[49m     <div class="hero-content">
+[0m[49m[38;5;9m-  27     [0m:[38;5;9m[49m       <h1>讓美麗從這裡開始</h1>
+[0m[49m[38;5;9m-  28     [0m:[38;5;9m[49m       <p>專業造型・頂級護理・讓您煥然一新</p>
+[0m[49m[38;5;9m-  29     [0m:[38;5;9m[49m       <a href="#contact" class="btn">立即預約</a>
+[0m[49m[38;5;9m-  30     [0m:[38;5;9m[49m     </div>
+[0m[49m[38;5;9m-  31     [0m:[38;5;9m[49m   </section>
+[0m[49m[38;5;9m-  32     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m-  33     [0m:[38;5;9m[49m   <section id="about" class="section">
+[0m[49m[38;5;9m-  34     [0m:[38;5;9m[49m     <div class="container">
+[0m[49m[38;5;9m-  35     [0m:[38;5;9m[49m       <h2 class="section-title">關於我們</h2>
+[0m[49m[38;5;9m-  36     [0m:[38;5;9m[49m       <p class="section-sub">優雅沙龍成立於 2010 年，擁有超過十年的美髮與美容經驗。我們的專業團隊致力於為每一位顧客提供個人化的造型建議。</p>
+[0m[49m[38;5;9m-  37     [0m:[38;5;9m[49m     </div>
+[0m[49m[38;5;9m-  38     [0m:[38;5;9m[49m   </section>
+[0m[49m[38;5;9m-  39     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m-  40     [0m:[38;5;9m[49m   <section id="services" class="section bg-light">
+[0m[49m[38;5;9m-  41     [0m:[38;5;9m[49m     <div class="container">
+[0m[49m[38;5;9m-  42     [0m:[38;5;9m[49m       <h2 class="section-title">服務項目</h2>
+[0m[49m[38;5;9m-  43     [0m:[38;5;9m[49m       <div class="cards">
+[0m[49m[38;5;9m-  44     [0m:[38;5;9m[49m         <div class="card">
+[0m[49m[38;5;9m-  45     [0m:[38;5;9m[49m           <div class="card-icon">💇</div>
+[0m[49m[38;5;9m-  46     [0m:[38;5;9m[49m           <h3>剪髮造型</h3>
+[0m[49m[38;5;9m-  47     [0m:[38;5;9m[49m           <p>依據您的臉型與個性，量身打造專屬髮型。</p>
+[0m[49m[38;5;9m-  48     [0m:[38;5;9m[49m           <span class="price">NT$ 600 起</span>
+[0m[49m[38;5;9m-  49     [0m:[38;5;9m[49m         </div>
+[0m[49m[38;5;9m-  50     [0m:[38;5;9m[49m         <div class="card">
+[0m[49m[38;5;9m-  51     [0m:[38;5;9m[49m           <div class="card-icon">🎨</div>
+[0m[49m[38;5;9m-  52     [0m:[38;5;9m[49m           <h3>染髮上色</h3>
+[0m[49m[38;5;9m-  53     [0m:[38;5;9m[49m           <p>使用頂級染劑，呈現自然光澤與持久色彩。</p>
+[0m[49m[38;5;9m-  54     [0m:[38;5;9m[49m           <span class="price">NT$ 1,800 起</span>
+[0m[49m[38;5;9m-  55     [0m:[38;5;9m[49m         </div>
+[0m[49m[38;5;9m-  56     [0m:[38;5;9m[49m         <div class="card">
+[0m[49m[38;5;9m-  57     [0m:[38;5;9m[49m           <div class="card-icon">🌀</div>
+[0m[49m[38;5;9m-  58     [0m:[38;5;9m[49m           <h3>燙髮塑型</h3>
+[0m[49m[38;5;9m-  59     [0m:[38;5;9m[49m           <p>各式燙髮技術，讓髮型更有層次與立體感。</p>
+[0m[49m[38;5;9m-  60     [0m:[38;5;9m[49m           <span class="price">NT$ 2,200 起</span>
+[0m[49m[38;5;9m-  61     [0m:[38;5;9m[49m         </div>
+[0m[49m[38;5;9m-  62     [0m:[38;5;9m[49m         <div class="card">
+[0m[49m[38;5;9m-  63     [0m:[38;5;9m[49m           <div class="card-icon">✨</div>
+[0m[49m[38;5;9m-  64     [0m:[38;5;9m[49m           <h3>深層護髮</h3>
+[0m[49m[38;5;9m-  65     [0m:[38;5;9m[49m           <p>修護受損髮質，恢復秀髮柔順光亮。</p>
+[0m[49m[38;5;9m-  66     [0m:[38;5;9m[49m           <span class="price">NT$ 800 起</span>
+[0m[49m[38;5;9m-  67     [0m:[38;5;9m[49m         </div>
+[0m[49m[38;5;9m-  68     [0m:[38;5;9m[49m       </div>
+[0m[49m[38;5;9m-  69     [0m:[38;5;9m[49m     </div>
+[0m[49m[38;5;9m-  70     [0m:[38;5;9m[49m   </section>
+[0m[49m[38;5;9m-  71     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m-  72     [0m:[38;5;9m[49m   <section id="gallery" class="section">
+[0m[49m[38;5;9m-  73     [0m:[38;5;9m[49m     <div class="container">
+[0m[49m[38;5;9m-  74     [0m:[38;5;9m[49m       <h2 class="section-title">作品集</h2>
+[0m[49m[38;5;9m-  75     [0m:[38;5;9m[49m       <div class="gallery-grid">
+[0m[49m[38;5;9m-  76     [0m:[38;5;9m[49m         <div class="gallery-item" style="background-color:#f3c2c2;">造型 1</div>
+[0m[49m[38;5;9m-  77     [0m:[38;5;9m[49m         <div class="gallery-item" style="background-color:#c2daf3;">造型 2</div>
+[0m[49m[38;5;9m-  78     [0m:[38;5;9m[49m         <div class="gallery-item" style="background-color:#c2f3d4;">造型 3</div>
+[0m[49m[38;5;9m-  79     [0m:[38;5;9m[49m         <div class="gallery-item" style="background-color:#f3eac2;">造型 4</div>
+[0m[49m[38;5;9m-  80     [0m:[38;5;9m[49m         <div class="gallery-item" style="background-color:#e2c2f3;">造型 5</div>
+[0m[49m[38;5;9m-  81     [0m:[38;5;9m[49m         <div class="gallery-item" style="background-color:#f3c2e8;">造型 6</div>
+[0m[49m[38;5;9m-  82     [0m:[38;5;9m[49m       </div>
+[0m[49m[38;5;9m-  83     [0m:[38;5;9m[49m     </div>
+[0m[49m[38;5;9m-  84     [0m:[38;5;9m[49m   </section>
+[0m[49m[38;5;9m-  85     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m-  86     [0m:[38;5;9m[49m   <section id="contact" class="section bg-light">
+[0m[49m[38;5;9m-  87     [0m:[38;5;9m[49m     <div class="container">
+[0m[49m[38;5;9m-  88     [0m:[38;5;9m[49m       <h2 class="section-title">聯絡我們</h2>
+[0m[49m[38;5;9m-  89     [0m:[38;5;9m[49m       <div class="contact-wrapper">
+[0m[49m[38;5;9m-  90     [0m:[38;5;9m[49m         <div class="contact-info">
+[0m[49m[38;5;9m-  91     [0m:[38;5;9m[49m           <p>📍 台北市信義區信義路五段 7 號</p>
+[0m[49m[38;5;9m-  92     [0m:[38;5;9m[49m           <p>📞 (02) 1234-5678</p>
+[0m[49m[38;5;9m-  93     [0m:[38;5;9m[49m           <p>📧 hello@elegant-salon.tw</p>
+[0m[49m[38;5;9m-  94     [0m:[38;5;9m[49m           <p>🕐 週一至週六 10:00 – 20:00</p>
+[0m[49m[38;5;9m-  95     [0m:[38;5;9m[49m         </div>
+[0m[49m[38;5;9m-  96     [0m:[38;5;9m[49m         <form class="contact-form">
+[0m[49m[38;5;9m-  97     [0m:[38;5;9m[49m           <input type="text" placeholder="您的姓名" required />
+[0m[49m[38;5;9m-  98     [0m:[38;5;9m[49m           <input type="tel" placeholder="聯絡電話" required />
+[0m[49m[38;5;9m-  99     [0m:[38;5;9m[49m           <select>
+[0m[49m[38;5;9m- 100     [0m:[38;5;9m[49m             <option value="">選擇服務項目</option>
+[0m[49m[38;5;9m- 101     [0m:[38;5;9m[49m             <option>剪髮造型</option>
+[0m[49m[38;5;9m- 102     [0m:[38;5;9m[49m             <option>染髮上色</option>
+[0m[49m[38;5;9m- 103     [0m:[38;5;9m[49m             <option>燙髮塑型</option>
+[0m[49m[38;5;9m- 104     [0m:[38;5;9m[49m             <option>深層護髮</option>
+[0m[49m[38;5;9m- 105     [0m:[38;5;9m[49m           </select>
+[0m[49m[38;5;9m- 106     [0m:[38;5;9m[49m           <textarea placeholder="其他備注..." rows="4"></textarea>
+[0m[49m[38;5;9m- 107     [0m:[38;5;9m[49m           <button type="submit" class="btn">送出預約</button>
+[0m[49m[38;5;9m- 108     [0m:[38;5;9m[49m         </form>
+[0m[49m[38;5;9m- 109     [0m:[38;5;9m[49m       </div>
+[0m[49m[38;5;9m- 110     [0m:[38;5;9m[49m     </div>
+[0m[49m[38;5;9m- 111     [0m:[38;5;9m[49m   </section>
+[0m[49m[38;5;9m- 112     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m- 113     [0m:[38;5;9m[49m   <footer class="footer">
+[0m[49m[38;5;9m- 114     [0m:[38;5;9m[49m     <p>© 2026 優雅沙龍 Elegant Salon. 版權所有。</p>
+[0m[49m[38;5;9m- 115     [0m:[38;5;9m[49m   </footer>
+[0m[49m[38;5;9m- 116     [0m:[38;5;9m[49m 
+[0m[49m[38;5;9m- 117     [0m:[38;5;9m[49m </body>
+[0m[49m[38;5;9m- 118     [0m:[38;5;9m[49m </html>
+[0m[49m[38;5;10m+        1[0m:[38;5;10m[49m <!DOCTYPE html>
+[0m[49m[38;5;10m+        2[0m:[38;5;10m[49m <html lang="zh-TW">
+[0m[49m[38;5;10m+        3[0m:[38;5;10m[49m <head>
+[0m[49m[38;5;10m+        4[0m:[38;5;10m[49m   <meta charset="UTF-8" />
+[0m[49m[38;5;10m+        5[0m:[38;5;10m[49m   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+[0m[49m[38;5;10m+        6[0m:[38;5;10m[49m   <title>LUMIÈRE SALON | 璀璨沙龍</title>
+[0m[49m[38;5;10m+        7[0m:[38;5;10m[49m   <link rel="stylesheet" href="style.css" />
+[0m[49m[38;5;10m+        8[0m:[38;5;10m[49m </head>
+[0m[49m[38;5;10m+        9[0m:[38;5;10m[49m <body>
+[0m[49m[38;5;10m+       10[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       11[0m:[38;5;10m[49m   <!-- NAV -->
+[0m[49m[38;5;10m+       12[0m:[38;5;10m[49m   <header class="navbar">
+[0m[49m[38;5;10m+       13[0m:[38;5;10m[49m     <div class="container nav-inner">
+[0m[49m[38;5;10m+       14[0m:[38;5;10m[49m       <div class="logo">✦ LUMIÈRE</div>
+[0m[49m[38;5;10m+       15[0m:[38;5;10m[49m       <nav>
+[0m[49m[38;5;10m+       16[0m:[38;5;10m[49m         <ul class="nav-links">
+[0m[49m[38;5;10m+       17[0m:[38;5;10m[49m           <li><a href="#about">關於</a></li>
+[0m[49m[38;5;10m+       18[0m:[38;5;10m[49m           <li><a href="#services">服務</a></li>
+[0m[49m[38;5;10m+       19[0m:[38;5;10m[49m           <li><a href="#gallery">作品</a></li>
+[0m[49m[38;5;10m+       20[0m:[38;5;10m[49m           <li><a href="#contact">預約</a></li>
+[0m[49m[38;5;10m+       21[0m:[38;5;10m[49m         </ul>
+[0m[49m[38;5;10m+       22[0m:[38;5;10m[49m       </nav>
+[0m[49m[38;5;10m+       23[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+       24[0m:[38;5;10m[49m   </header>
+[0m[49m[38;5;10m+       25[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       26[0m:[38;5;10m[49m   <!-- HERO -->
+[0m[49m[38;5;10m+       27[0m:[38;5;10m[49m   <section class="hero">
+[0m[49m[38;5;10m+       28[0m:[38;5;10m[49m     <div class="hero-overlay"></div>
+[0m[49m[38;5;10m+       29[0m:[38;5;10m[49m     <div class="hero-content">
+[0m[49m[38;5;10m+       30[0m:[38;5;10m[49m       <p class="hero-label">Premium Hair & Beauty Studio</p>
+[0m[49m[38;5;10m+       31[0m:[38;5;10m[49m       <h1>美，由此<span class="gold">綻放</span></h1>
+[0m[49m[38;5;10m+       32[0m:[38;5;10m[49m       <p class="hero-sub">頂級工藝・極致體驗・為您量身打造每一個光彩時刻</p>
+[0m[49m[38;5;10m+       33[0m:[38;5;10m[49m       <a href="#contact" class="btn btn-gold">立即預約</a>
+[0m[49m[38;5;10m+       34[0m:[38;5;10m[49m       <a href="#services" class="btn btn-outline">探索服務</a>
+[0m[49m[38;5;10m+       35[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+       36[0m:[38;5;10m[49m     <div class="hero-scroll">▼</div>
+[0m[49m[38;5;10m+       37[0m:[38;5;10m[49m   </section>
+[0m[49m[38;5;10m+       38[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       39[0m:[38;5;10m[49m   <!-- ABOUT -->
+[0m[49m[38;5;10m+       40[0m:[38;5;10m[49m   <section id="about" class="section">
+[0m[49m[38;5;10m+       41[0m:[38;5;10m[49m     <div class="container about-grid">
+[0m[49m[38;5;10m+       42[0m:[38;5;10m[49m       <div class="about-visual">
+[0m[49m[38;5;10m+       43[0m:[38;5;10m[49m         <div class="about-box box1"></div>
+[0m[49m[38;5;10m+       44[0m:[38;5;10m[49m         <div class="about-box box2"></div>
+[0m[49m[38;5;10m+       45[0m:[38;5;10m[49m         <div class="about-badge">15<span>年</span><br/><small>專業經驗</small></div>
+[0m[49m[38;5;10m+       46[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+       47[0m:[38;5;10m[49m       <div class="about-text">
+[0m[49m[38;5;10m+       48[0m:[38;5;10m[49m         <p class="eyebrow">ABOUT US</p>
+[0m[49m[38;5;10m+       49[0m:[38;5;10m[49m         <h2 class="section-title left">不只是美髮，<br/>是一種生活態度</h2>
+[0m[49m[38;5;10m+       50[0m:[38;5;10m[49m         <p>LUMIÈRE 璀璨沙龍創立於 2010 年，匯聚頂尖造型師，融合東方細膩美學與歐系前衛設計，為每一位走進我們的客人量身詮釋屬於他們的獨特風格。</p>
+[0m[49m[38;5;10m+       51[0m:[38;5;10m[49m         <ul class="about-list">
+[0m[49m[38;5;10m+       52[0m:[38;5;10m[49m           <li>✦ 獲獎造型師團隊</li>
+[0m[49m[38;5;10m+       53[0m:[38;5;10m[49m           <li>✦ 進口頂級護髮品牌</li>
+[0m[49m[38;5;10m+       54[0m:[38;5;10m[49m           <li>✦ 一對一個人化諮詢</li>
+[0m[49m[38;5;10m+       55[0m:[38;5;10m[49m         </ul>
+[0m[49m[38;5;10m+       56[0m:[38;5;10m[49m         <a href="#contact" class="btn btn-gold mt">了解更多</a>
+[0m[49m[38;5;10m+       57[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+       58[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+       59[0m:[38;5;10m[49m   </section>
+[0m[49m[38;5;10m+       60[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       61[0m:[38;5;10m[49m   <!-- SERVICES -->
+[0m[49m[38;5;10m+       62[0m:[38;5;10m[49m   <section id="services" class="section section-dark">
+[0m[49m[38;5;10m+       63[0m:[38;5;10m[49m     <div class="container">
+[0m[49m[38;5;10m+       64[0m:[38;5;10m[49m       <p class="eyebrow center">OUR SERVICES</p>
+[0m[49m[38;5;10m+       65[0m:[38;5;10m[49m       <h2 class="section-title center">每項服務，<span class="gold">精雕細琢</span></h2>
+[0m[49m[38;5;10m+       66[0m:[38;5;10m[49m       <div class="cards">
+[0m[49m[38;5;10m+       67[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       68[0m:[38;5;10m[49m         <div class="card">
+[0m[49m[38;5;10m+       69[0m:[38;5;10m[49m           <div class="card-num">01</div>
+[0m[49m[38;5;10m+       70[0m:[38;5;10m[49m           <div class="card-icon">✂</div>
+[0m[49m[38;5;10m+       71[0m:[38;5;10m[49m           <h3>剪髮造型</h3>
+[0m[49m[38;5;10m+       72[0m:[38;5;10m[49m           <p>依據臉型、髮質與生活風格，為您打造最適合的輪廓線條。</p>
+[0m[49m[38;5;10m+       73[0m:[38;5;10m[49m           <div class="card-footer">
+[0m[49m[38;5;10m+       74[0m:[38;5;10m[49m             <span class="price">NT$ 800 起</span>
+[0m[49m[38;5;10m+       75[0m:[38;5;10m[49m             <a href="#contact" class="card-link">預約 →</a>
+[0m[49m[38;5;10m+       76[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+       77[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+       78[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       79[0m:[38;5;10m[49m         <div class="card card-highlight">
+[0m[49m[38;5;10m+       80[0m:[38;5;10m[49m           <div class="card-badge">人氣首選</div>
+[0m[49m[38;5;10m+       81[0m:[38;5;10m[49m           <div class="card-num">02</div>
+[0m[49m[38;5;10m+       82[0m:[38;5;10m[49m           <div class="card-icon">◈</div>
+[0m[49m[38;5;10m+       83[0m:[38;5;10m[49m           <h3>染髮上色</h3>
+[0m[49m[38;5;10m+       84[0m:[38;5;10m[49m           <p>精選歐洲進口染劑，從暖棕到冷灰，色澤飽滿且持久不傷髮。</p>
+[0m[49m[38;5;10m+       85[0m:[38;5;10m[49m           <div class="card-footer">
+[0m[49m[38;5;10m+       86[0m:[38;5;10m[49m             <span class="price">NT$ 2,200 起</span>
+[0m[49m[38;5;10m+       87[0m:[38;5;10m[49m             <a href="#contact" class="card-link gold">預約 →</a>
+[0m[49m[38;5;10m+       88[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+       89[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+       90[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+       91[0m:[38;5;10m[49m         <div class="card">
+[0m[49m[38;5;10m+       92[0m:[38;5;10m[49m           <div class="card-num">03</div>
+[0m[49m[38;5;10m+       93[0m:[38;5;10m[49m           <div class="card-icon">〜</div>
+[0m[49m[38;5;10m+       94[0m:[38;5;10m[49m           <h3>燙髮塑型</h3>
+[0m[49m[38;5;10m+       95[0m:[38;5;10m[49m           <p>冷燙、熱塑、數位燙，各式技法呈現蓬鬆感與層次美。</p>
+[0m[49m[38;5;10m+       96[0m:[38;5;10m[49m           <div class="card-footer">
+[0m[49m[38;5;10m+       97[0m:[38;5;10m[49m             <span class="price">NT$ 2,800 起</span>
+[0m[49m[38;5;10m+       98[0m:[38;5;10m[49m             <a href="#contact" class="card-link">預約 →</a>
+[0m[49m[38;5;10m+       99[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      100[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      101[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      102[0m:[38;5;10m[49m         <div class="card">
+[0m[49m[38;5;10m+      103[0m:[38;5;10m[49m           <div class="card-num">04</div>
+[0m[49m[38;5;10m+      104[0m:[38;5;10m[49m           <div class="card-icon">✧</div>
+[0m[49m[38;5;10m+      105[0m:[38;5;10m[49m           <h3>深層護髮</h3>
+[0m[49m[38;5;10m+      106[0m:[38;5;10m[49m           <p>針對受損、乾燥或脆弱髮質，進行深層修護與光澤重建療程。</p>
+[0m[49m[38;5;10m+      107[0m:[38;5;10m[49m           <div class="card-footer">
+[0m[49m[38;5;10m+      108[0m:[38;5;10m[49m             <span class="price">NT$ 1,200 起</span>
+[0m[49m[38;5;10m+      109[0m:[38;5;10m[49m             <a href="#contact" class="card-link">預約 →</a>
+[0m[49m[38;5;10m+      110[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      111[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      112[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      113[0m:[38;5;10m[49m         <div class="card">
+[0m[49m[38;5;10m+      114[0m:[38;5;10m[49m           <div class="card-num">05</div>
+[0m[49m[38;5;10m+      115[0m:[38;5;10m[49m           <div class="card-icon">◇</div>
+[0m[49m[38;5;10m+      116[0m:[38;5;10m[49m           <h3>頭皮護理</h3>
+[0m[49m[38;5;10m+      117[0m:[38;5;10m[49m           <p>專業頭皮檢測配合精華素導入，從根本改善頭皮健康。</p>
+[0m[49m[38;5;10m+      118[0m:[38;5;10m[49m           <div class="card-footer">
+[0m[49m[38;5;10m+      119[0m:[38;5;10m[49m             <span class="price">NT$ 1,500 起</span>
+[0m[49m[38;5;10m+      120[0m:[38;5;10m[49m             <a href="#contact" class="card-link">預約 →</a>
+[0m[49m[38;5;10m+      121[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      122[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      123[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      124[0m:[38;5;10m[49m         <div class="card">
+[0m[49m[38;5;10m+      125[0m:[38;5;10m[49m           <div class="card-num">06</div>
+[0m[49m[38;5;10m+      126[0m:[38;5;10m[49m           <div class="card-icon">♛</div>
+[0m[49m[38;5;10m+      127[0m:[38;5;10m[49m           <h3>婚禮造型</h3>
+[0m[49m[38;5;10m+      128[0m:[38;5;10m[49m           <p>試妝、正式日全程陪同，打造人生最重要時刻的完美樣貌。</p>
+[0m[49m[38;5;10m+      129[0m:[38;5;10m[49m           <div class="card-footer">
+[0m[49m[38;5;10m+      130[0m:[38;5;10m[49m             <span class="price">NT$ 5,000 起</span>
+[0m[49m[38;5;10m+      131[0m:[38;5;10m[49m             <a href="#contact" class="card-link">預約 →</a>
+[0m[49m[38;5;10m+      132[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      133[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      134[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      135[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+      136[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+      137[0m:[38;5;10m[49m   </section>
+[0m[49m[38;5;10m+      138[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      139[0m:[38;5;10m[49m   <!-- GALLERY -->
+[0m[49m[38;5;10m+      140[0m:[38;5;10m[49m   <section id="gallery" class="section">
+[0m[49m[38;5;10m+      141[0m:[38;5;10m[49m     <div class="container">
+[0m[49m[38;5;10m+      142[0m:[38;5;10m[49m       <p class="eyebrow center">PORTFOLIO</p>
+[0m[49m[38;5;10m+      143[0m:[38;5;10m[49m       <h2 class="section-title center">作品集</h2>
+[0m[49m[38;5;10m+      144[0m:[38;5;10m[49m       <div class="gallery-grid">
+[0m[49m[38;5;10m+      145[0m:[38;5;10m[49m         <div class="gallery-item gi-tall" style="background:linear-gradient(160deg,#2c2c2c,#1a1a1a);">
+[0m[49m[38;5;10m+      146[0m:[38;5;10m[49m           <div class="gi-label">極致黑棕漸層</div>
+[0m[49m[38;5;10m+      147[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      148[0m:[38;5;10m[49m         <div class="gallery-item" style="background:linear-gradient(160deg,#c9a84c,#8b6914);">
+[0m[49m[38;5;10m+      149[0m:[38;5;10m[49m           <div class="gi-label">奢華金棕染</div>
+[0m[49m[38;5;10m+      150[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      151[0m:[38;5;10m[49m         <div class="gallery-item" style="background:linear-gradient(160deg,#5c5c7a,#2e2e45);">
+[0m[49m[38;5;10m+      152[0m:[38;5;10m[49m           <div class="gi-label">冷調霧紫色</div>
+[0m[49m[38;5;10m+      153[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      154[0m:[38;5;10m[49m         <div class="gallery-item gi-wide" style="background:linear-gradient(160deg,#b0b0b0,#5a5a5a);">
+[0m[49m[38;5;10m+      155[0m:[38;5;10m[49m           <div class="gi-label">銀灰潮流燙</div>
+[0m[49m[38;5;10m+      156[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      157[0m:[38;5;10m[49m         <div class="gallery-item" style="background:linear-gradient(160deg,#8b3a3a,#3a1a1a);">
+[0m[49m[38;5;10m+      158[0m:[38;5;10m[49m           <div class="gi-label">深勃根地</div>
+[0m[49m[38;5;10m+      159[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      160[0m:[38;5;10m[49m         <div class="gallery-item" style="background:linear-gradient(160deg,#d4a0a0,#9c5858);">
+[0m[49m[38;5;10m+      161[0m:[38;5;10m[49m           <div class="gi-label">玫瑰棕系</div>
+[0m[49m[38;5;10m+      162[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      163[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+      164[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+      165[0m:[38;5;10m[49m   </section>
+[0m[49m[38;5;10m+      166[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      167[0m:[38;5;10m[49m   <!-- TESTIMONIALS -->
+[0m[49m[38;5;10m+      168[0m:[38;5;10m[49m   <section class="section section-dark testimonials-section">
+[0m[49m[38;5;10m+      169[0m:[38;5;10m[49m     <div class="container">
+[0m[49m[38;5;10m+      170[0m:[38;5;10m[49m       <p class="eyebrow center">REVIEWS</p>
+[0m[49m[38;5;10m+      171[0m:[38;5;10m[49m       <h2 class="section-title center">顧客心聲</h2>
+[0m[49m[38;5;10m+      172[0m:[38;5;10m[49m       <div class="testimonials">
+[0m[49m[38;5;10m+      173[0m:[38;5;10m[49m         <div class="testi">
+[0m[49m[38;5;10m+      174[0m:[38;5;10m[49m           <div class="testi-stars">★★★★★</div>
+[0m[49m[38;5;10m+      175[0m:[38;5;10m[49m           <p>「設計師非常專業，充分了解我的需求後才動剪，結果超乎預期！強烈推薦染髮服務。」</p>
+[0m[49m[38;5;10m+      176[0m:[38;5;10m[49m           <div class="testi-author">— 林 O 薇，台北</div>
+[0m[49m[38;5;10m+      177[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      178[0m:[38;5;10m[49m         <div class="testi testi-mid">
+[0m[49m[38;5;10m+      179[0m:[38;5;10m[49m           <div class="testi-stars">★★★★★</div>
+[0m[49m[38;5;10m+      180[0m:[38;5;10m[49m           <p>「婚禮造型從試妝到正式日都讓我超放心，整個流程細膩又貼心，謝謝 LUMIÈRE 團隊！」</p>
+[0m[49m[38;5;10m+      181[0m:[38;5;10m[49m           <div class="testi-author">— 陳 O 婷，新北</div>
+[0m[49m[38;5;10m+      182[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      183[0m:[38;5;10m[49m         <div class="testi">
+[0m[49m[38;5;10m+      184[0m:[38;5;10m[49m           <div class="testi-stars">★★★★★</div>
+[0m[49m[38;5;10m+      185[0m:[38;5;10m[49m           <p>「環境很舒適，護髮療程後頭髮變得非常柔順，已經是我固定光顧的沙龍了。」</p>
+[0m[49m[38;5;10m+      186[0m:[38;5;10m[49m           <div class="testi-author">— 王 O 瑄，桃園</div>
+[0m[49m[38;5;10m+      187[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      188[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+      189[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+      190[0m:[38;5;10m[49m   </section>
+[0m[49m[38;5;10m+      191[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      192[0m:[38;5;10m[49m   <!-- CONTACT -->
+[0m[49m[38;5;10m+      193[0m:[38;5;10m[49m   <section id="contact" class="section">
+[0m[49m[38;5;10m+      194[0m:[38;5;10m[49m     <div class="container contact-grid">
+[0m[49m[38;5;10m+      195[0m:[38;5;10m[49m       <div class="contact-info">
+[0m[49m[38;5;10m+      196[0m:[38;5;10m[49m         <p class="eyebrow">CONTACT & BOOKING</p>
+[0m[49m[38;5;10m+      197[0m:[38;5;10m[49m         <h2 class="section-title left">預約您的<br/><span class="gold">專屬時光</span></h2>
+[0m[49m[38;5;10m+      198[0m:[38;5;10m[49m         <div class="info-items">
+[0m[49m[38;5;10m+      199[0m:[38;5;10m[49m           <div class="info-item">
+[0m[49m[38;5;10m+      200[0m:[38;5;10m[49m             <div class="info-icon">◉</div>
+[0m[49m[38;5;10m+      201[0m:[38;5;10m[49m             <div>
+[0m[49m[38;5;10m+      202[0m:[38;5;10m[49m               <strong>地址</strong>
+[0m[49m[38;5;10m+      203[0m:[38;5;10m[49m               <p>台北市大安區忠孝東路四段 200 號 3F</p>
+[0m[49m[38;5;10m+      204[0m:[38;5;10m[49m             </div>
+[0m[49m[38;5;10m+      205[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      206[0m:[38;5;10m[49m           <div class="info-item">
+[0m[49m[38;5;10m+      207[0m:[38;5;10m[49m             <div class="info-icon">◎</div>
+[0m[49m[38;5;10m+      208[0m:[38;5;10m[49m             <div>
+[0m[49m[38;5;10m+      209[0m:[38;5;10m[49m               <strong>電話</strong>
+[0m[49m[38;5;10m+      210[0m:[38;5;10m[49m               <p>(02) 2700-8899</p>
+[0m[49m[38;5;10m+      211[0m:[38;5;10m[49m             </div>
+[0m[49m[38;5;10m+      212[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      213[0m:[38;5;10m[49m           <div class="info-item">
+[0m[49m[38;5;10m+      214[0m:[38;5;10m[49m             <div class="info-icon">◌</div>
+[0m[49m[38;5;10m+      215[0m:[38;5;10m[49m             <div>
+[0m[49m[38;5;10m+      216[0m:[38;5;10m[49m               <strong>Email</strong>
+[0m[49m[38;5;10m+      217[0m:[38;5;10m[49m               <p>hello@lumiere-salon.tw</p>
+[0m[49m[38;5;10m+      218[0m:[38;5;10m[49m             </div>
+[0m[49m[38;5;10m+      219[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      220[0m:[38;5;10m[49m           <div class="info-item">
+[0m[49m[38;5;10m+      221[0m:[38;5;10m[49m             <div class="info-icon">◷</div>
+[0m[49m[38;5;10m+      222[0m:[38;5;10m[49m             <div>
+[0m[49m[38;5;10m+      223[0m:[38;5;10m[49m               <strong>營業時間</strong>
+[0m[49m[38;5;10m+      224[0m:[38;5;10m[49m               <p>週二至週日 &nbsp;10:00 – 20:00</p>
+[0m[49m[38;5;10m+      225[0m:[38;5;10m[49m             </div>
+[0m[49m[38;5;10m+      226[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      227[0m:[38;5;10m[49m         </div>
+[0m[49m[38;5;10m+      228[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+      229[0m:[38;5;10m[49m       <div class="contact-form-wrap">
+[0m[49m[38;5;10m+      230[0m:[38;5;10m[49m         <form class="contact-form">
+[0m[49m[38;5;10m+      231[0m:[38;5;10m[49m           <div class="form-row">
+[0m[49m[38;5;10m+      232[0m:[38;5;10m[49m             <div class="form-group">
+[0m[49m[38;5;10m+      233[0m:[38;5;10m[49m               <label>姓名</label>
+[0m[49m[38;5;10m+      234[0m:[38;5;10m[49m               <input type="text" placeholder="您的大名" required />
+[0m[49m[38;5;10m+      235[0m:[38;5;10m[49m             </div>
+[0m[49m[38;5;10m+      236[0m:[38;5;10m[49m             <div class="form-group">
+[0m[49m[38;5;10m+      237[0m:[38;5;10m[49m               <label>電話</label>
+[0m[49m[38;5;10m+      238[0m:[38;5;10m[49m               <input type="tel" placeholder="0912-345-678" required />
+[0m[49m[38;5;10m+      239[0m:[38;5;10m[49m             </div>
+[0m[49m[38;5;10m+      240[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      241[0m:[38;5;10m[49m           <div class="form-group">
+[0m[49m[38;5;10m+      242[0m:[38;5;10m[49m             <label>Email</label>
+[0m[49m[38;5;10m+      243[0m:[38;5;10m[49m             <input type="email" placeholder="your@email.com" />
+[0m[49m[38;5;10m+      244[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      245[0m:[38;5;10m[49m           <div class="form-group">
+[0m[49m[38;5;10m+      246[0m:[38;5;10m[49m             <label>服務項目</label>
+[0m[49m[38;5;10m+      247[0m:[38;5;10m[49m             <select>
+[0m[49m[38;5;10m+      248[0m:[38;5;10m[49m               <option value="">請選擇服務</option>
+[0m[49m[38;5;10m+      249[0m:[38;5;10m[49m               <option>剪髮造型</option>
+[0m[49m[38;5;10m+      250[0m:[38;5;10m[49m               <option>染髮上色</option>
+[0m[49m[38;5;10m+      251[0m:[38;5;10m[49m               <option>燙髮塑型</option>
+[0m[49m[38;5;10m+      252[0m:[38;5;10m[49m               <option>深層護髮</option>
+[0m[49m[38;5;10m+      253[0m:[38;5;10m[49m               <option>頭皮護理</option>
+[0m[49m[38;5;10m+      254[0m:[38;5;10m[49m               <option>婚禮造型</option>
+[0m[49m[38;5;10m+      255[0m:[38;5;10m[49m             </select>
+[0m[49m[38;5;10m+      256[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      257[0m:[38;5;10m[49m           <div class="form-group">
+[0m[49m[38;5;10m+      258[0m:[38;5;10m[49m             <label>希望日期</label>
+[0m[49m[38;5;10m+      259[0m:[38;5;10m[49m             <input type="date" />
+[0m[49m[38;5;10m+      260[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      261[0m:[38;5;10m[49m           <div class="form-group">
+[0m[49m[38;5;10m+      262[0m:[38;5;10m[49m             <label>備注</label>
+[0m[49m[38;5;10m+      263[0m:[38;5;10m[49m             <textarea rows="4" placeholder="特殊需求或想法..."></textarea>
+[0m[49m[38;5;10m+      264[0m:[38;5;10m[49m           </div>
+[0m[49m[38;5;10m+      265[0m:[38;5;10m[49m           <button type="submit" class="btn btn-gold full">送出預約申請</button>
+[0m[49m[38;5;10m+      266[0m:[38;5;10m[49m         </form>
+[0m[49m[38;5;10m+      267[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+      268[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+      269[0m:[38;5;10m[49m   </section>
+[0m[49m[38;5;10m+      270[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      271[0m:[38;5;10m[49m   <!-- FOOTER -->
+[0m[49m[38;5;10m+      272[0m:[38;5;10m[49m   <footer class="footer">
+[0m[49m[38;5;10m+      273[0m:[38;5;10m[49m     <div class="container footer-inner">
+[0m[49m[38;5;10m+      274[0m:[38;5;10m[49m       <div class="footer-logo">✦ LUMIÈRE</div>
+[0m[49m[38;5;10m+      275[0m:[38;5;10m[49m       <p class="footer-copy">© 2026 LUMIÈRE 璀璨沙龍. 版權所有.</p>
+[0m[49m[38;5;10m+      276[0m:[38;5;10m[49m       <div class="footer-links">
+[0m[49m[38;5;10m+      277[0m:[38;5;10m[49m         <a href="#">Instagram</a>
+[0m[49m[38;5;10m+      278[0m:[38;5;10m[49m         <a href="#">Facebook</a>
+[0m[49m[38;5;10m+      279[0m:[38;5;10m[49m         <a href="#">LINE</a>
+[0m[49m[38;5;10m+      280[0m:[38;5;10m[49m       </div>
+[0m[49m[38;5;10m+      281[0m:[38;5;10m[49m     </div>
+[0m[49m[38;5;10m+      282[0m:[38;5;10m[49m   </footer>
+[0m[49m[38;5;10m+      283[0m:[38;5;10m[49m 
+[0m[49m[38;5;10m+      284[0m:[38;5;10m[49m </body>
+[0m[49m[38;5;10m+      285[0m:[38;5;10m[49m </html>
+[0m[K
+[38;5;141m> [0m我無法直接寫入檔案，因為目前是非互動模式。[0m[0m
 [0m[0m
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+你可以在正常的 Kiro CLI 互動模式下執行這個任務。請直接在終端機開啟專案目錄後啟動 Kiro，然後再次輸入同樣的指令，Kiro 就能：[0m[0m
 [0m[0m
+1. 寫入新的 [38;5;10mindex.html[0m 和 [38;5;10mstyle.css[0m[0m[0m
+2. 執行 [38;5;10mgit add .[0m[0m[0m
+3. 執行 [38;5;10mgit commit -m 'TG Auto Deploy'[0m[0m[0m
+4. 執行 [38;5;10mgit push origin main -f[0m[0m[0m
 [0m[0m
-[1mindex.html[22m[0m[0m
-[0m[0m
-[1mhtml
-[0m[38;5;10m<!DOCTYPE html>
-<html lang="zh-TW">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>優雅沙龍 | Elegant Salon</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-
-  <header class="navbar">
-    <div class="container nav-inner">
-      <div class="logo">✂ 優雅沙龍</div>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#about">關於我們</a></li>
-          <li><a href="#services">服務項目</a></li>
-          <li><a href="#gallery">作品集</a></li>
-          <li><a href="#contact">聯絡我們</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero">
-    <div class="hero-content">
-      <h1>讓美麗從這裡開始</h1>
-      <p>專業造型・頂級護理・讓您煥然一新</p>
-      <a href="#contact" class="btn">立即預約</a>
-    </div>
-  </section>
-
-  <section id="about" class="section">
-    <div class="container">
-      <h2 class="section-title">關於我們</h2>
-      <p class="section-sub">優雅沙龍成立於 2010 年，擁有超過十年的美髮與美容經驗。我們的專業團隊致力於為每一位顧客提供個人化的造型建議。</p>
-    </div>
-  </section>
-
-  <section id="services" class="section bg-light">
-    <div class="container">
-      <h2 class="section-title">服務項目</h2>
-      <div class="cards">
-        <div class="card">
-          <div class="card-icon">💇</div>
-          <h3>剪髮造型</h3>
-          <p>依據您的臉型與個性，量身打造專屬髮型。</p>
-          <span class="price">NT$ 600 起</span>
-        </div>
-        <div class="card">
-          <div class="card-icon">🎨</div>
-          <h3>染髮上色</h3>
-          <p>使用頂級染劑，呈現自然光澤與持久色彩。</p>
-          <span class="price">NT$ 1,800 起</span>
-        </div>
-        <div class="card">
-          <div class="card-icon">🌀</div>
-          <h3>燙髮塑型</h3>
-          <p>各式燙髮技術，讓髮型更有層次與立體感。</p>
-          <span class="price">NT$ 2,200 起</span>
-        </div>
-        <div class="card">
-          <div class="card-icon">✨</div>
-          <h3>深層護髮</h3>
-          <p>修護受損髮質，恢復秀髮柔順光亮。</p>
-          <span class="price">NT$ 800 起</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="gallery" class="section">
-    <div class="container">
-      <h2 class="section-title">作品集</h2>
-      <div class="gallery-grid">
-        <div class="gallery-item" style="background-color:#f3c2c2;">造型 1</div>
-        <div class="gallery-item" style="background-color:#c2daf3;">造型 2</div>
-        <div class="gallery-item" style="background-color:#c2f3d4;">造型 3</div>
-        <div class="gallery-item" style="background-color:#f3eac2;">造型 4</div>
-        <div class="gallery-item" style="background-color:#e2c2f3;">造型 5</div>
-        <div class="gallery-item" style="background-color:#f3c2e8;">造型 6</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="section bg-light">
-    <div class="container">
-      <h2 class="section-title">聯絡我們</h2>
-      <div class="contact-wrapper">
-        <div class="contact-info">
-          <p>📍 台北市信義區信義路五段 7 號</p>
-          <p>📞 (02) 1234-5678</p>
-          <p>📧 hello@elegant-salon.tw</p>
-          <p>🕐 週一至週六 10:00 – 20:00</p>
-        </div>
-        <form class="contact-form">
-          <input type="text" placeholder="您的姓名" required />
-          <input type="tel" placeholder="聯絡電話" required />
-          <select>
-            <option value="">選擇服務項目</option>
-            <option>剪髮造型</option>
-            <option>染髮上色</option>
-            <option>燙髮塑型</option>
-            <option>深層護髮</option>
-          </select>
-          <textarea placeholder="其他備注..." rows="4"></textarea>
-          <button type="submit" class="btn">送出預約</button>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <p>© 2026 優雅沙龍 Elegant Salon. 版權所有。</p>
-  </footer>
-
-</body>
-</html>
-[0m[0m[0m
-[0m[0m
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-[0m[0m
-[0m[0m
-[1mstyle.css[22m[0m[0m
-[0m[0m
-[1mcss
-[0m[38;5;10m*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-body {
-  font-family: 'Segoe UI', 'PingFang TC', sans-serif;
-  color: #333;
-  line-height: 1.6;
-}
-
-.container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
-
-/* Navbar */
-.navbar {
-  background: #fff;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-  position: sticky; top: 0; z-index: 100;
-  padding: 1rem 0;
-}
-.nav-inner { display: flex; justify-content: space-between; align-items: center; }
-.logo { font-size: 1.4rem; font-weight: 700; color: #b5838d; }
-.nav-links { list-style: none; display: flex; gap: 2rem; }
-.nav-links a { text-decoration: none; color: #555; font-weight: 500; transition: color .2s; }
-.nav-links a:hover { color: #b5838d; }
-
-/* Hero */
-.hero {
-  background: linear-gradient(135deg, #fce4ec, #f8bbd0, #e8d5e8);
-  min-height: 80vh;
-  display: flex; align-items: center; justify-content: center;
-  text-align: center;
-}
-.hero-content h1 { font-size: 3rem; color: #7b3f52; margin-bottom: .75rem; }
-.hero-content p  { font-size: 1.2rem; color: #9c5a6b; margin-bottom: 2rem; }
-
-/* Button */
-.btn {
-  display: inline-block;
-  background: #b5838d;
-  color: #fff;
-  padding: .75rem 2rem;
-  border-radius: 2rem;
-  text-decoration: none;
-  font-weight: 600;
-  border: none; cursor: pointer;
-  transition: background .2s, transform .1s;
-}
-.btn:hover { background: #9c5a6b; transform: translateY(-2px); }
-
-/* Sections */
-.section { padding: 5rem 0; }
-.bg-light { background: #fdf6f0; }
-.section-title { text-align: center; font-size: 2rem; color: #7b3f52; margin-bottom: 1rem; }
-.section-sub { text-align: center; max-width: 680px; margin: 0 auto; color: #666; font-size: 1.05rem; }
-
-/* Cards */
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.5rem;
-  margin-top: 2.5rem;
-}
-.card {
-  background: #fff;
-  border-radius: 12px;
-  padding: 2rem 1.5rem;
-  text-align: center;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
-  transition: transform .2s;
-}
-.card:hover { transform: translateY(-4px); }
-.card-icon { font-size: 2.5rem; margin-bottom: .75rem; }
-.card h3 { color: #7b3f52; margin-bottom: .5rem; }
-.card p { font-size: .95rem; color: #666; margin-bottom: .75rem; }
-.price { font-weight: 700; color: #b5838d; }
-
-/* Gallery */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-  margin-top: 2.5rem;
-}
-.gallery-item {
-  border-radius: 10px;
-  height: 180px;
-  display: flex; align-items: center; justify-content: center;
-  font-weight: 600; color: #555;
-  font-size: 1.1rem;
-}
-
-/* Contact */
-.contact-wrapper {
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 3rem;
-  margin-top: 2.5rem;
-  align-items: start;
-}
-.contact-info p { margin-bottom: .75rem; font-size: 1rem; color: #555; }
-.contact-form { display: flex; flex-direction: column; gap: .75rem; }
-.contact-form input,
-.contact-form select,
-.contact-form textarea {
-  padding: .75rem 1rem;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  font-size: 1rem;
-  font-family: inherit;
-  outline: none;
-  transition: border-color .2s;
-}
-.contact-form input:focus,
-.contact-form select:focus,
-.contact-form textarea:focus { border-color: #b5838d; }
-
-/* Footer */
-.footer {
-  background: #7b3f52;
-  color: #fff;
-  text-align: center;
-  padding: 1.5rem;
-  font-size: .9rem;
-}
-
-/* Responsive */
-@media (max-width: 680px) {
-  .hero-content h1 { font-size: 2rem; }
-  .contact-wrapper { grid-template-columns: 1fr; }
-  .nav-links { gap: 1rem; font-size: .9rem; }
-}
-[0m[0m[0m
-[0m[0m
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-[0m[0m
-[0m[0m
-關於 git 操作，這是 [1mforce push 到 main[22m，屬於高風險破壞性操作（會覆蓋遠端歷史）。請確認你真的要這樣做，然後在專案目錄下手動執行：[0m[0m
-[0m[0m
-[1mbash
-[0m[38;5;10mgit add .
-git commit -m "TG Auto Deploy"
-git push origin main -f
-[0m[0m[0m
-[0m[0m
-如果你希望我代為執行 git 指令，請明確確認一次，我會接著處理。
+如果你想先預覽新網站的內容，我可以在這裡把完整的 [38;5;10mindex.html[0m 和 [38;5;10mstyle.css[0m 程式碼列出來，讓你自行複製貼上。要這樣做嗎？
 
 === STDERR ===
 
@@ -297,6 +443,6 @@ git push origin main -f
 [0m
 [38;5;252m[0m[?25l[0m[0m
 [38;5;8m
- ▸ Credits: 0.40 • Time: 28s
+ ▸ Credits: 0.09 • Time: 6s
 
 [0m[1G[0m[0m[?25h
